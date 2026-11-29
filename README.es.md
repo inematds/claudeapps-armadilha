@@ -52,7 +52,7 @@ Detalles, límites completos y fuentes: [CORRENTES.md](CORRENTES.md).
 | Para qué | **tu propia app**, la que usas todos los días | la **página compartida por enlace** |
 | Dónde funciona | en tu computadora (sin internet) y en la pantalla del celular | en una computadora o servidor tuyo, se abre por enlace |
 | Quién la usa | tú (y las personas a quienes se la instales) | varias personas mediante la dirección |
-| Enlace | próximo kit, en preparación | [inematds/artefatos-livres](https://github.com/inematds/artefatos-livres) |
+| Enlace | [inematds/apps-free](https://github.com/inematds/apps-free) | [inematds/artefatos-livres](https://github.com/inematds/artefatos-livres) |
 
 Para elegir **qué** apps vale la pena crear en Claude: [Apps de Claude — el filtro de la app](https://inematds.github.io/apps-do-claude/guia/es/).
 

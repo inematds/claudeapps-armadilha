@@ -32,4 +32,4 @@ páginas oficiais antes de decidir: o que é beta muda.
 ## Quando vale usar o app do Claude
 
 - Protótipo, prova de ideia, ferramenta da semana, mostrar para o time: vale, é rápido.
-- O que você usa todo dia e não pode parar: guarde a cópia e tire de lá (próximo kit: `apps-free`).
+- O que você usa todo dia e não pode parar: guarde a cópia e tire de lá (kit [apps-free](https://github.com/inematds/apps-free)).
