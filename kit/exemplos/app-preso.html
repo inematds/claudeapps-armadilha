@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Resumo do dia (exemplo preso)</title></head>
+<body>
+<h1>Resumo do dia</h1>
+<textarea id="t"></textarea><button id="b">Resumir</button><pre id="out"></pre>
+<script>
+// exemplo de app que depende do Claude: pede o resumo ao Claude e guarda no armazenamento dele
+document.getElementById('b').onclick = async () => {
+  const r = await window.claude.complete('Resuma: ' + document.getElementById('t').value);
+  document.getElementById('out').textContent = r;
+  await window.storage.set('ultimo', r);
+};
+</script>
+</body></html>

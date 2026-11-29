@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Contador de água (exemplo livre)</title></head>
+<body>
+<h1>Copos de água hoje: <span id="n">0</span></h1>
+<button id="b">+1 copo</button>
+<script>
+// exemplo de app que roda em qualquer navegador: guarda no próprio navegador, não chama o Claude
+let n = Number(localStorage.getItem('copos') || 0);
+const el = document.getElementById('n'); el.textContent = n;
+document.getElementById('b').onclick = () => { n++; el.textContent = n; localStorage.setItem('copos', n); };
+</script>
+</body></html>
