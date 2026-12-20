@@ -1,0 +1,25 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "ZGKeRIXMcZE",
+   "titulo": "A armadilha do /APPS do Claude: pare de alugar o seu app (o apps-free tira ele de lá)",
+   "data": "2026-11-30",
+   "canal": "",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "fonte": "manual"
+  },
+  {
+   "id": "37-Y8HmHAec",
+   "titulo": "A armadilha do /APPs do Claude #shorts",
+   "data": "2026-11-29",
+   "canal": "",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "fonte": "manual"
+  }
+ ]
+}
