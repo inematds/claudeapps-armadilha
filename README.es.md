@@ -56,6 +56,31 @@ Detalles, límites completos y fuentes: [CORRENTES.md](CORRENTES.md).
 
 Para elegir **qué** apps vale la pena crear en Claude: [Apps de Claude — el filtro de la app](https://inematds.github.io/apps-do-claude/guia/es/).
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. Necesitas tener acceso a Claude Code o a Codex, y los pedidos gastan el límite de tu plan. El kit no cobra por uso ni pide clave de API. Para saber el valor del plan, revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Lee el kit, pregunta qué apps usas, explica el resultado, separa las dos listas y prepara la salida. Esto gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** La prueba de las seis cadenas lee el código de la app en tu computadora, sin internet y sin llamar a la IA. Solo necesita Python.
+
+## Qué incluye el kit
+
+Este kit te ayuda a descubrir qué ata a Claude cada app que instalaste desde él, guardar tu copia y planear la salida de las que usas todos los días. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Prueba de las seis cadenas](kit/verificar_app.py)**: lee el código de tu app, sin abrirla, marca cada cadena como atada o libre y señala las líneas con señales de Claude.
+- **[Ficha de las seis cadenas (en portugués)](CORRENTES.md)**: explica qué ata a una app instalada desde Claude, con los límites de tamaño y los enlaces de la ayuda oficial.
+- **[Pedido 1: probar tus apps (en portugués)](prompts/PEDIDOS.md)**: pide el código de cada app, ejecuta la prueba y separa lo que puede quedarse en Claude de lo que debe salir.
+- **[Pedido 2: guardar tu copia (en portugués)](prompts/PEDIDOS.md)**: guarda una copia de cada app con la fecha en el nombre y una nota corta: de dónde vino, qué hace y qué la ata.
+- **[Pedido 3: preparar la salida (en portugués)](prompts/PEDIDOS.md)**: enumera lo que hay que rehacer para que la app funcione fuera de Claude y el costo de cada opción, sin hacer el cambio.
+
+**Lo que viene incluido**
+
+- **[Ejemplo de app atada](kit/exemplos/app-preso.html)**: muestra una app que le pide resúmenes a Claude y guarda los datos en él, para que veas cómo la prueba marca cinco cadenas.
+- **[Ejemplo de app libre](kit/exemplos/app-livre.html)**: cuenta vasos de agua en cualquier navegador y guarda el número ahí mismo, sin llamar a Claude.
+- **[Pruebas automáticas](kit/test_verificar_app.py)**: comprueban en 8 situaciones si el programa responde bien, como app atada, app libre y archivo demasiado grande.
+
 ---
 
 ## Instalación técnica

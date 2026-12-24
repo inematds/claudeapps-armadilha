@@ -56,6 +56,31 @@ Detalhes, limites completos e fontes: [CORRENTES.md](CORRENTES.md).
 
 Para escolher **quais** apps vale a pena criar no Claude: [Apps do Claude — o filtro do app](https://inematds.github.io/apps-do-claude/guia/).
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Você precisa ter acesso ao Claude Code ou ao Codex, e os pedidos gastam o limite do seu plano. O kit não cobra por uso nem pede chave de API. Para saber o valor do plano, confira o preço no site oficial.
+
+- **🧠 IA:** Lê o kit, pergunta quais apps você usa, explica o resultado, separa as duas listas e prepara a saída. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O teste das seis correntes lê o código do app no seu computador, sem internet e sem chamar IA. Precisa só do Python.
+
+## O que vem no kit
+
+Este kit serve para você descobrir o que prende ao Claude cada app que instalou por ele, guardar a sua cópia e planejar a saída do que usa todo dia. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Teste das seis correntes](kit/verificar_app.py)**: lê o código do seu app, sem abrir o app, marca cada corrente como presa ou livre e aponta as linhas com sinais do Claude.
+- **[Ficha das seis correntes](CORRENTES.md)**: explica o que prende um app instalado pelo Claude, com os limites de tamanho e os links da ajuda oficial.
+- **[Pedido 1: testar os seus apps](prompts/PEDIDOS.md)**: pede o código de cada app, roda o teste e separa o que pode ficar no Claude do que deve sair.
+- **[Pedido 2: guardar a cópia](prompts/PEDIDOS.md)**: guarda uma cópia de cada app com a data no nome e uma nota curta: de onde veio, o que faz e o que o prende.
+- **[Pedido 3: preparar a saída](prompts/PEDIDOS.md)**: lista o que refazer para o app rodar fora do Claude e o custo de cada opção, sem fazer a troca.
+
+**O que vem junto**
+
+- **[Exemplo de app preso](kit/exemplos/app-preso.html)**: mostra um app que pede resumos ao Claude e guarda os dados nele, para você ver o teste marcar cinco correntes.
+- **[Exemplo de app livre](kit/exemplos/app-livre.html)**: conta copos de água em qualquer navegador e guarda o número ali mesmo, sem chamar o Claude.
+- **[Testes automáticos](kit/test_verificar_app.py)**: conferem em 8 situações se o programa responde certo, como app preso, app livre e arquivo grande demais.
+
 ---
 
 ## Instalação técnica

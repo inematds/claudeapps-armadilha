@@ -56,6 +56,31 @@ Details, full limits and sources: [CORRENTES.md](CORRENTES.md).
 
 To choose **which** apps are worth creating in Claude: [Claude Apps — the app filter](https://inematds.github.io/apps-do-claude/guia/en/).
 
+## How much it costs
+
+The guide and the kit are free. You need access to Claude Code or Codex, and the requests use up your plan's limit. The kit doesn't charge per use or ask for an API key. To find out what the plan costs, check the price on the official site.
+
+- **🧠 AI:** Reads the kit, asks which apps you use, explains the result, separates the two lists and prepares the exit. This uses up your plan's limit.
+- **⚙️ Software, no AI:** The six-chain test reads the app's code on your computer, with no internet and without calling AI. It only needs Python.
+
+## What’s in the kit
+
+This kit helps you find out what holds each app you installed through Claude, save your own copy and plan the exit for whatever you use every day. Here’s what you get:
+
+**The main pieces**
+
+- **[Six-chain test](kit/verificar_app.py)**: reads your app's code, without opening the app, marks each chain as held or free and points to the lines with signs of Claude.
+- **[Six-chain sheet (in Portuguese)](CORRENTES.md)**: explains what holds an app installed through Claude, with the size limits and the links to the official help.
+- **[Prompt 1: test your apps (in Portuguese)](prompts/PEDIDOS.md)**: asks for each app's code, runs the test and sorts what can stay in Claude from what should leave.
+- **[Prompt 2: save your own copy (in Portuguese)](prompts/PEDIDOS.md)**: saves a copy of each app with the date in the name and a short note: where it came from, what it does and what holds it.
+- **[Prompt 3: prepare the exit (in Portuguese)](prompts/PEDIDOS.md)**: lists what to rebuild for the app to run outside Claude and the cost of each option, without making the switch.
+
+**What comes with it**
+
+- **[Example of a held app](kit/exemplos/app-preso.html)**: shows an app that asks Claude for summaries and saves its data there, so you can see the test mark five chains.
+- **[Example of a free app](kit/exemplos/app-livre.html)**: counts glasses of water in any browser and saves the number right there, without calling Claude.
+- **[Automated tests](kit/test_verificar_app.py)**: check in 8 situations whether the program answers correctly, such as a held app, a free app and a file that is too large.
+
 ---
 
 ## Technical setup
